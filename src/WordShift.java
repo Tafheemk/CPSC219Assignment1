@@ -145,10 +145,7 @@ public class WordShift {
                 continue;
             }
 
-            /**
-             * Checks whether two words differ by exactly one character (case-insensitive).
-             * This is used to enforce the "one letter per turn" rule.
-             */
+
 
             // Input 2: exactly one letter different from last accepted word
             if (!isOneDifferent(lastWord, guess)) {
