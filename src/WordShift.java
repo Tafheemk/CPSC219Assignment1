@@ -152,7 +152,7 @@ public class WordShift {
 
             // Input 2: exactly one letter different from last accepted word
             if (!isOneDifferent(lastWord, guess)) {
-                System.out.println("Invalid guess: change exactly ONE letter from " + lastWord + ".\n");
+                System.out.println("Invalid guess: change exactly one letter from " + lastWord + ".\n");
                 continue;
             }
 
