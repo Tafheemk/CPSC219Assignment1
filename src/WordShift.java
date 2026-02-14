@@ -311,10 +311,12 @@ public class WordShift {
 
     /**
      * Checks whether two words differ by exactly one character (case-insensitive).
+     * This enforces the "change one letter each turn" rule.
      * @param word1 First word
      * @param word2 Second word
      * @return true if same length and exactly one position differs; false otherwise
      */
+
     public static boolean isOneDifferent(String word1, String word2) {
         if (word1 == null || word2 == null) {
             return false;
