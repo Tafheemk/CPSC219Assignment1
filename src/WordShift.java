@@ -379,9 +379,9 @@ public class WordShift {
 
         // Lazy-load dictionary
         if (DICTIONARY == null) {
-            
-DICTIONARY = tryLoadDictionary(DICTIONARY_FILENAME);
+            DICTIONARY = tryLoadDictionary(DICTIONARY_FILENAME);
         }
+
 
         // If we couldn't load a dictionary file, treat all alphabetic words as allowed.
         if (DICTIONARY.isEmpty()) {
