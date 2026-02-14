@@ -97,7 +97,8 @@ public class WordShift {
 
         System.out.println("Welcome to WordShift!");
         System.out.println("Start: " + startingWord + "   Target: " + endingWord);
-        System.out.println("Type 'exit' to quit.\n");
+        System.out.println("Type 'exit' at any time to quit.\n");
+
 
         while (guessCounter < MAX_GUESSES) {
 
