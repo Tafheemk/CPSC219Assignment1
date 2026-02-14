@@ -122,6 +122,7 @@ public class WordShift {
             }
 
             // Input 4: Ignore guessing current word
+            // Re-guessing the current word is ignored so it doesn't waste a guess.
             if (guess.equalsIgnoreCase(lastWord)) {
                 System.out.println("(Ignored) You already are on that word.\n");
                 continue;
