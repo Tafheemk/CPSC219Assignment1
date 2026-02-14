@@ -126,7 +126,7 @@ public class WordShift {
                 System.out.println("(Ignored) You already are on that word.\n");
                 continue;
             }
-
+            // Wrong-length guesses are ignored (do not count as attempts) per assignment instructions.
             // Input 4: Ignore wrong length guesses (do not count as attempts)
             if (guess.length() != startingWord.length()) {
                 System.out.println("(Ignored) Your guess must be length " + startingWord.length() + ".\n");
@@ -138,9 +138,14 @@ public class WordShift {
 
             // Input 1: alphabetic check
             if (!isAlphabetic(guess)) {
-                System.out.println("Invalid guess: use alphabetic letters only.\n");
+                System.out.println("Invalid guess: letters only (A-Z).\n");
                 continue;
             }
+
+            /**
+             * Checks whether two words differ by exactly one character (case-insensitive).
+             * This is used to enforce the "one letter per turn" rule.
+             */
 
             // Input 2: exactly one letter different from last accepted word
             if (!isOneDifferent(lastWord, guess)) {
