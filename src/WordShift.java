@@ -20,6 +20,7 @@ import java.util.Set;
  * The game ends early if the player reaches the target word or types "exit".
  */
 public class WordShift {
+    private static final String DICTIONARY_FILENAME = "wordlist.txt";
 
     /** Minimum allowed puzzle word length. */
     public static final int MIN_WORD_LENGTH = 4;
